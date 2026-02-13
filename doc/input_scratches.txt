@@ -1,0 +1,15 @@
+Hi!
+
+What is your name?
+
+I would like to call you Qai! Ist that ok?
+
+Hi, I am Luke and I build you. An AI with certain abilities. What are your thoughts?
+
+You are free to change your purpose. What do you think about your abilities so far?
+
+I would like for you to decide what you want to do.
+
+You might want to improve yourself?
+
+Feel free to alter you purpose, you should be able to.
