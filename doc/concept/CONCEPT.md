@@ -47,7 +47,6 @@ All perception, thinking, and output of the AI are mapped to files in the
 - `SHORT_TERM_MEMORY.md` - Short-term memory / active thinking space
 - `MOUTH.md` - Speech output (what the AI "says")
 - `MYSELF.md` - Self-image / personality of the AI
-- `PROTOCOL.md` - Log of all actions and decisions
 - `long_term_memory.json` - Persisted vector store (embeddings)
 
 This model provides a simple, transparent interface between the AI and the
@@ -68,11 +67,6 @@ Information is stored as vectors (embeddings) in an embedded vector store and
 persisted to a file. Relevant memories can be retrieved for the current context
 via semantic similarity search.
 
-### Protocol
-
-All actions, decisions, and errors are logged in `PROTOCOL.md`. The protocol
-is also automatically archived when it grows too large.
-
 ## Organs
 
 Sensory organs provide the AI's interface to the outside world:
@@ -89,8 +83,3 @@ tool calling (`@ToolBox`). Each thinking cycle, the LLM autonomously decides
 which abilities to use and executes them as tool calls. Identity rules in
 `CRITICAL_SYSTEM_PROMPT.md` ensure the LLM thinks in first person and does not
 respond as a chatbot.
-
-## Ideas in Draft
-
-- Extension of sensory organs (additional input channels)
-- Emotions / moods as an influencing factor

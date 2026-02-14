@@ -68,9 +68,7 @@ checks the file length:
 
 ## Logging
 
-All actions and decisions are logged via `ProtocolService` to `PROTOCOL.md`.
-The protocol is also automatically archived
-(`PROTOCOL_<timestamp>.md`) when it exceeds 10,000 characters.
+All actions and decisions are logged via Quarkus Panache Logging.
 
 ## Classes Involved
 
@@ -85,4 +83,3 @@ The protocol is also automatically archived
 | `Mouth`                  | Write/clear `MOUTH.md`                       |
 | `LongTermMemory`         | Long-term memory (vector DB): store and query |
 | `FileService`            | Centralized file access (read, write, clear)  |
-| `ProtocolService`        | Logging all actions to `PROTOCOL.md`          |

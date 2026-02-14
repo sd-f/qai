@@ -43,7 +43,6 @@ Actions include:
 - Thinking: LLM call with self-image and short-term memory as context
 - Talking: output to `MOUTH.md`
 - Recalling: querying long-term memory (vector DB)
-- Logging all actions to `PROTOCOL.md`
 - Archiving short-term memory (`SHORT_TERM_MEMORY.md`): after each write, the
   length is checked. If it exceeds a limit, the oldest part is summarized
   (LLM), stored in long-term memory, and archived to a timestamped file. This

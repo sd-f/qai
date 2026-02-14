@@ -1,5 +1,16 @@
 # Qai - Quarkus AI
 
+### TL;DR
+
+Run with:
+```bash
+./mvnw quarkus:dev
+```
+
+Follow quarkus log and `ai/MOUTH.md` for the AI's thoughts and responses. Interact by writing to `ai/EYES.md`.
+
+## Introduction
+
 An autonomous AI agent that simulates cognition through a scheduled thinking loop. Built with Java 25, Quarkus, and LangChain4j.
 
 The agent thinks in cycles: it perceives input, reasons using an LLM with tool calling, and acts in the world - all through a simple file-based interface. It maintains short-term and long-term memory, can speak, recall memories, and even modify its own personality.
@@ -45,12 +56,13 @@ See [doc/](doc/) for detailed documentation.
 Create a `.env` file:
 
 ```properties
-THINKING_SCHEDULER=1m
-# LLM Connection (OpenAI-compatible)
+THINK_EVERY=1m
+
+QUARKUS_LANGCHAIN4J_CHAT_MODEL_PROVIDER=openai
+
+# LLM Configuration
 QUARKUS_LANGCHAIN4J_OPENAI_BASE_URL=https://changeme
 QUARKUS_LANGCHAIN4J_OPENAI_API_KEY=changeme
-
-# Chat Model
 QUARKUS_LANGCHAIN4J_OPENAI_CHAT_MODEL_MODEL_NAME=changeme
 # QUARKUS_LANGCHAIN4J_OPENAI_CHAT_MODEL_LOG_REQUESTS=true
 # QUARKUS_LANGCHAIN4J_OPENAI_CHAT_MODEL_LOG_RESPONSES=true
@@ -58,6 +70,9 @@ QUARKUS_LANGCHAIN4J_OPENAI_CHAT_MODEL_MODEL_NAME=changeme
 # Embedding Model
 QUARKUS_LANGCHAIN4J_OPENAI_EMBEDDING_MODEL_MODEL_NAME=changeme
 ```
+
+I used locally hosted (open-webui, ollama) gpt-oss:20b and 
+nomic-embed-text:latest (embedding) that gave impressive results.
 
 See [Quarkus LangChain4j docs](https://docs.quarkiverse.io/quarkus-langchain4j/dev/index.html) for all configuration options.
 
@@ -74,6 +89,10 @@ See [Quarkus LangChain4j docs](https://docs.quarkiverse.io/quarkus-langchain4j/d
 - [Software](doc/software/SOFTWARE.md) - Technical implementation
 - [Development](doc/development/DEVELOPMENT.md) - Development approach
 
+
+## Currently working on:
+
+- Anthropic Api Integration setup and doc
 
 ## Improvement Ideas
 
